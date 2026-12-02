@@ -1,0 +1,13 @@
+2026-12-03 09:00:10 INFO Banking Application Started
+2026-12-03 09:01:15 INFO Database Connected
+2026-12-03 09:02:20 INFO POST /api/login HTTP 200
+2026-12-03 09:03:10 INFO GET /api/account/balance HTTP 200
+2026-12-03 09:05:20 WARN Database Query Response Slow
+2026-12-03 09:06:10 INFO POST /api/login HTTP 200
+2026-12-03 09:06:30 ERROR requestId=REQ101 SQLTimeoutException
+2026-12-03 09:06:31 ERROR requestId=REQ101 GET /api/account/balance HTTP 500
+2026-12-03 09:07:10 WARN Database Query Retry Attempt
+2026-12-03 09:08:10 ERROR requestId=REQ102 SQLTimeoutException
+2026-12-03 09:08:11 ERROR requestId=REQ102 GET /api/account/balance HTTP 500
+2026-12-03 09:09:10 INFO POST /api/login HTTP 200
+2026-12-03 09:10:10 WARN Balance API Response Time Exceeded
